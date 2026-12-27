@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic>=2,<3
+ultralytics==8.3.200
+pillow
+sqlalchemy[asyncio]
+asyncpg
+alembic
+python-dotenv
+pyjwt
+python-multipart
+pytest
+httpx
