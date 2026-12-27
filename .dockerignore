@@ -1,0 +1,11 @@
+**
+!requirements.txt
+!src/
+!src/**/*.py
+!runs/
+!runs/Baseline/
+!runs/Baseline/best.pt
+.env
+.env.*
+.venv/
+**/__pycache__/
